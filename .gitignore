@@ -1,0 +1,29 @@
+# 가상환경
+.venv/
+venv/
+
+# 파이썬 캐시
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 모델 가중치 (용량이 커서 Git에 올리지 않음 → README의 다운로드 안내 참고)
+weights/*.pth
+weights/*.pt
+weights/*.onnx
+
+# 앱이 만든 결과 영상
+outputs/
+
+# 대용량 원본 영상 (데모 샘플은 짧은 것만 따로 관리)
+samples/*.mov
+samples/*.MOV
+
+# 에디터/OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Claude 로컬 설정
+.claude/settings.local.json

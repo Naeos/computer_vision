@@ -1,0 +1,9 @@
+file,shot,true,pred,confidence,prob_negative,prob_positive,correct,pred_inference.py,confidence_inference.py,match
+20261125_232231.jpg,far(crop),negative,positive,0.9776,0.0224,0.9776,False,positive,0.9776,True
+20261125_232232.jpg,far(crop),negative,negative,0.7754,0.7754,0.2246,True,negative,0.7754,True
+20261129_201756.jpg,close,negative,negative,0.6409,0.6409,0.3591,True,negative,0.6409,True
+20261129_201816.jpg,close,negative,negative,0.7733,0.7733,0.2267,True,negative,0.7733,True
+20261125_230229.jpg,far(crop),positive,positive,0.9999,0.0001,0.9999,True,positive,0.9999,True
+20261125_230230.jpg,far(crop),positive,positive,0.9999,0.0001,0.9999,True,positive,0.9999,True
+20261129_195817.jpg,close,positive,positive,0.9983,0.0017,0.9983,True,positive,0.9983,True
+20261129_195909.jpg,close,positive,positive,0.8698,0.1302,0.8698,True,positive,0.8698,True

@@ -1,0 +1,24 @@
+# 건전지 극성(+/−) 판별 웹앱 의존성 (Python 3.10 ~ 3.12)
+#
+# PyTorch는 GPU 유무에 따라 설치 방법이 다르다.
+#   - CPU만:  pip install -r requirements.txt  (아래 torch 줄이 CPU 빌드로 설치됨)
+#   - NVIDIA GPU: 먼저 https://pytorch.org 안내대로 CUDA 빌드를 설치한 뒤 이 파일을 설치
+#       예) pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+torch>=2.2
+torchvision>=0.17
+
+# 웹 UI (theme/css를 launch()에 넘기는 6.x API 사용)
+gradio>=6.0,<7
+
+# 영상/이미지 처리
+opencv-python>=4.8
+imageio-ffmpeg>=0.5     # 브라우저 재생용 H.264 mp4 저장 (ffmpeg 바이너리 포함)
+pillow>=10.1         # ImageFont.load_default(size=) 사용
+numpy>=1.26
+
+# 설정 파일, 그래프
+pyyaml>=6.0
+matplotlib>=3.8
+
+# 테스트
+pytest>=8.0
