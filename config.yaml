@@ -1,22 +1,24 @@
 # 건전지 극성 판별 웹앱 설정
 # 모델을 바꿀 때는 이 파일만 고치면 된다 (코드 수정 불필요).
 #
-# ⚠ model / preprocess 항목은 아직 팀원에게 확정받지 않은 "예시 값"이다.
-#   가중치를 받으면 CLAUDE.md 4장 체크리스트대로 실제 값으로 채울 것.
+# model / preprocess 값은 팀원이 보낸 weights/model_info.json, reference/inference.py 기준이다.
+# (최종 모델: ResNet34 파인튜닝, test 정확도 92.41%)
+# tests/test_samples.py가 이 값이 model_info.json과 같은지, samples 8장 결과가 팀원 결과와 같은지 확인한다.
 
 model:
-  arch: resnet18                      # torchvision 이름 그대로 (resnet18, resnet50, vgg16 ...)
-  weights: weights/best_model.pth     # 파일이 없으면 더미 모델로 실행된다
+  arch: resnet34                      # torchvision 이름 그대로 (resnet18, resnet50, vgg16 ...)
+  weights: weights/model.pth          # 파일이 없으면 더미 모델로 실행된다
+  info: weights/model_info.json       # 팀원이 준 모델 정보 (tests/test_samples.py가 위 값과 대조)
   num_outputs: 2                      # 2 = softmax, 1 = sigmoid
-  class_names: ["negative", "positive"]   # 모델 출력 인덱스 순서 그대로 (ImageFolder = 폴더명 알파벳 순)
+  class_names: ["negative", "positive"]   # 모델 출력 인덱스 순서 그대로 (model_info.json의 idx_to_class)
   positive_class: positive            # class_names 중 "양극(+)"에 해당하는 이름
   trust_full_model: false             # 전체 모델(torch.save(model)) 파일을 믿고 열지 여부. 믿을 수 있는 파일일 때만 true
 
-preprocess:                           # 팀원의 "검증용" transform과 완전히 같아야 한다
-  resize: 256                         # 정수 = 짧은 변 기준 Resize(256), [224, 224] = 고정 크기 Resize((224, 224))
-  center_crop: 224                    # 쓰지 않으면 null
-  mean: [0.485, 0.456, 0.406]
-  std: [0.229, 0.224, 0.225]
+preprocess:                           # 팀원의 "검증용" transform(test_transform)과 완전히 같아야 한다
+  resize: [224, 224]                  # 정수 = 짧은 변 기준 Resize(256), [224, 224] = 고정 크기 Resize((224, 224))
+  center_crop: null                   # 쓰지 않으면 null
+  mean: [0.5, 0.5, 0.5]               # Normalize(mean=0.5, std=0.5) — ImageNet 값이 아님에 주의
+  std: [0.5, 0.5, 0.5]
 
 inference:
   device: auto                        # auto | cpu | cuda
@@ -33,6 +35,9 @@ video:
 
 crop:
   center_ratio: 0.6                   # "가운데만 판별" 옵션을 켰을 때 짧은 변 대비 정사각형 크기 비율
+  # 학습 이미지는 건전지가 화면 대부분을 차지하는 224x224라서, 영상 프레임은 가운데를 잘라 넣는 것이 기본
+  video_default: true                 # 영상 탭 "가운데 영역만 판별" 체크박스 기본값
+  image_default: false                # 이미지 탭 기본값 (업로드 사진은 보통 이미 건전지 중심으로 찍혀 있음)
 
 webcam:
   stream_every: 0.2                   # 웹캠 프레임 처리 간격(초)

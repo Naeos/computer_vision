@@ -200,12 +200,24 @@ def load_model(cfg: dict[str, Any]) -> LoadedModel:
         warnings = []
 
     model.to(device).eval()
-    check_output_size(model, device, int(m["num_outputs"]), int(cfg["preprocess"].get("center_crop") or 224))
+    check_output_size(model, device, int(m["num_outputs"]), model_input_size(cfg["preprocess"]))
     arch = m["arch"] if not isinstance(ckpt, nn.Module) else f"{type(model).__name__} (전체 모델)"
     return LoadedModel(model, device, arch, count_params(model), str(path), False, warnings)
 
 
-def check_output_size(model: nn.Module, device: torch.device, num_outputs: int, size: int = 224) -> None:
+def model_input_size(pre_cfg: dict[str, Any]) -> tuple[int, int]:
+    """전처리를 거친 뒤 모델에 들어가는 (높이, 너비). center_crop → 고정 resize → 정수 resize 순."""
+    crop = pre_cfg.get("center_crop")
+    if crop:
+        return (int(crop[0]), int(crop[1])) if isinstance(crop, (list, tuple)) else (int(crop), int(crop))
+    resize = pre_cfg.get("resize")
+    if isinstance(resize, (list, tuple)):
+        return int(resize[0]), int(resize[1])
+    return int(resize or 224), int(resize or 224)  # 짧은 변 기준 resize: 정사각형 입력이면 이 크기
+
+
+def check_output_size(model: nn.Module, device: torch.device, num_outputs: int,
+                      size: tuple[int, int] = (224, 224)) -> None:
     """시험 추론 1번으로 출력 개수가 config의 num_outputs와 같은지 확인한다.
 
     전체 모델 파일은 구조를 config로 만들지 않으므로, 여기서 확인하지 않으면
@@ -213,7 +225,7 @@ def check_output_size(model: nn.Module, device: torch.device, num_outputs: int, 
     """
     try:
         with torch.inference_mode():
-            out = model(torch.zeros(1, 3, size, size, device=device))
+            out = model(torch.zeros(1, 3, *size, device=device))
     except Exception as e:
         raise ModelLoadError(f"모델 시험 추론에 실패했습니다: {type(e).__name__}: {e}") from e
     got = out.reshape(1, -1).shape[1]
