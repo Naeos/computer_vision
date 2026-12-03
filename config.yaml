@@ -34,9 +34,9 @@ video:
   smoothing_window: 5                 # 구간 판정은 최근 N프레임 이동평균으로 (sample_fps 5 → 약 1초). 1이면 끔
   min_segment_s: 0.5                  # 이보다 짧은 구간은 앞뒤 중 더 긴 구간에 합침 (0이면 끔, 그래프는 그대로)
   # 디버그: 모델에 실제로 들어가는 이미지를 일정 간격으로 저장 (크롭 안에 건전지가 들어가는지 확인용)
-  # output_dir 아래에 만든다 (→ outputs/debug_crops/<결과영상이름>/). 발표 때는 0으로 꺼 둘 것
+  # output_dir 아래에 만든다 (→ outputs/debug_crops/<결과영상이름>/). 기본은 꺼 둠
   debug_crops_dir: debug_crops
-  debug_crop_every_s: 1.0             # 몇 초마다 저장할지 (0이면 저장 안 함)
+  debug_crop_every_s: 0               # 몇 초마다 저장할지 (0이면 저장 안 함). 확인할 때만 1.0 등으로 켬
 
 crop:
   center_ratio: 0.6                   # "가운데만 판별" 옵션을 켰을 때 짧은 변 대비 정사각형 크기 비율
