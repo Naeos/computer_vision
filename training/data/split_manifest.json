@@ -1,0 +1,5522 @@
+[
+ {
+  "src": "양극/양극/20261125_232208(0).jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1723,
+   953,
+   582,
+   688
+  ],
+  "crop_window": [
+   1497,
+   780,
+   1031
+  ],
+  "det_score": 0.811,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232208.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1857,
+   1034,
+   262,
+   604
+  ],
+  "crop_window": [
+   1535,
+   883,
+   906
+  ],
+  "det_score": 0.764,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232210.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1757,
+   787,
+   526,
+   594
+  ],
+  "crop_window": [
+   1574,
+   638,
+   890
+  ],
+  "det_score": 0.815,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232211.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1976,
+   712,
+   490,
+   799
+  ],
+  "crop_window": [
+   1621,
+   512,
+   1198
+  ],
+  "det_score": 0.814,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232212.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1811,
+   644,
+   405,
+   836
+  ],
+  "crop_window": [
+   1386,
+   434,
+   1253
+  ],
+  "det_score": 0.819,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232213.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1931,
+   738,
+   526,
+   561
+  ],
+  "crop_window": [
+   1773,
+   597,
+   841
+  ],
+  "det_score": 0.817,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232214.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   2009,
+   972,
+   653,
+   712
+  ],
+  "crop_window": [
+   1801,
+   793,
+   1068
+  ],
+  "det_score": 0.723,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232215.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1843,
+   824,
+   267,
+   643
+  ],
+  "crop_window": [
+   1495,
+   663,
+   963
+  ],
+  "det_score": 0.814,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232216.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   2006,
+   956,
+   382,
+   502
+  ],
+  "crop_window": [
+   1820,
+   830,
+   752
+  ],
+  "det_score": 0.795,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232218.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1778,
+   1155,
+   300,
+   733
+  ],
+  "crop_window": [
+   1378,
+   972,
+   1099
+  ],
+  "det_score": 0.824,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232220.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1880,
+   766,
+   373,
+   925
+  ],
+  "crop_window": [
+   1372,
+   534,
+   1387
+  ],
+  "det_score": 0.831,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232222.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1756,
+   842,
+   559,
+   758
+  ],
+  "crop_window": [
+   1466,
+   652,
+   1137
+  ],
+  "det_score": 0.73,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232223.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1730,
+   759,
+   523,
+   735
+  ],
+  "crop_window": [
+   1440,
+   575,
+   1102
+  ],
+  "det_score": 0.863,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232224.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1932,
+   555,
+   356,
+   827
+  ],
+  "crop_window": [
+   1489,
+   347,
+   1240
+  ],
+  "det_score": 0.866,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232225.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1657,
+   869,
+   290,
+   679
+  ],
+  "crop_window": [
+   1293,
+   699,
+   1017
+  ],
+  "det_score": 0.794,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232106.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1828,
+   1111,
+   323,
+   616
+  ],
+  "crop_window": [
+   1527,
+   957,
+   924
+  ],
+  "det_score": 0.631,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232107.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1828,
+   881,
+   472,
+   650
+  ],
+  "crop_window": [
+   1576,
+   718,
+   975
+  ],
+  "det_score": 0.701,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232108.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1739,
+   932,
+   398,
+   586
+  ],
+  "crop_window": [
+   1498,
+   785,
+   878
+  ],
+  "det_score": 0.76,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232109.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1962,
+   855,
+   411,
+   729
+  ],
+  "crop_window": [
+   1620,
+   672,
+   1093
+  ],
+  "det_score": 0.76,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232110.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1589,
+   905,
+   400,
+   798
+  ],
+  "crop_window": [
+   1190,
+   705,
+   1196
+  ],
+  "det_score": 0.78,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232111.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1831,
+   848,
+   397,
+   721
+  ],
+  "crop_window": [
+   1488,
+   667,
+   1081
+  ],
+  "det_score": 0.689,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232113.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1822,
+   1170,
+   284,
+   433
+  ],
+  "crop_window": [
+   1638,
+   1061,
+   649
+  ],
+  "det_score": 0.683,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232114.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1481,
+   1195,
+   287,
+   398
+  ],
+  "crop_window": [
+   1326,
+   1095,
+   596
+  ],
+  "det_score": 0.66,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232116.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1654,
+   688,
+   574,
+   564
+  ],
+  "crop_window": [
+   1510,
+   539,
+   861
+  ],
+  "det_score": 0.654,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232117.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1671,
+   834,
+   436,
+   691
+  ],
+  "crop_window": [
+   1370,
+   661,
+   1036
+  ],
+  "det_score": 0.725,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232119.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1922,
+   546,
+   369,
+   867
+  ],
+  "crop_window": [
+   1455,
+   329,
+   1300
+  ],
+  "det_score": 0.745,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232120.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1689,
+   702,
+   413,
+   631
+  ],
+  "crop_window": [
+   1422,
+   544,
+   946
+  ],
+  "det_score": 0.751,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232121.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1717,
+   820,
+   688,
+   735
+  ],
+  "crop_window": [
+   1510,
+   636,
+   1102
+  ],
+  "det_score": 0.753,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232122.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1584,
+   871,
+   400,
+   815
+  ],
+  "crop_window": [
+   1172,
+   667,
+   1222
+  ],
+  "det_score": 0.728,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232123.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1797,
+   926,
+   516,
+   769
+  ],
+  "crop_window": [
+   1477,
+   733,
+   1153
+  ],
+  "det_score": 0.718,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232353(0).jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1543,
+   1025,
+   637,
+   769
+  ],
+  "crop_window": [
+   1284,
+   832,
+   1152
+  ],
+  "det_score": 0.829,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232353.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1847,
+   1013,
+   359,
+   691
+  ],
+  "crop_window": [
+   1508,
+   840,
+   1036
+  ],
+  "det_score": 0.666,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232354.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1921,
+   856,
+   574,
+   650
+  ],
+  "crop_window": [
+   1720,
+   693,
+   975
+  ],
+  "det_score": 0.815,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232356.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1765,
+   879,
+   424,
+   857
+  ],
+  "crop_window": [
+   1334,
+   664,
+   1285
+  ],
+  "det_score": 0.778,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232357.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1527,
+   560,
+   574,
+   741
+  ],
+  "crop_window": [
+   1257,
+   375,
+   1111
+  ],
+  "det_score": 0.891,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232358.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1521,
+   1124,
+   657,
+   855
+  ],
+  "crop_window": [
+   1207,
+   910,
+   1281
+  ],
+  "det_score": 0.815,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232359.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1538,
+   1225,
+   614,
+   674
+  ],
+  "crop_window": [
+   1339,
+   1056,
+   1010
+  ],
+  "det_score": 0.808,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232400.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1494,
+   570,
+   758,
+   783
+  ],
+  "crop_window": [
+   1286,
+   374,
+   1173
+  ],
+  "det_score": 0.829,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232401(0).jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1721,
+   689,
+   509,
+   744
+  ],
+  "crop_window": [
+   1417,
+   503,
+   1115
+  ],
+  "det_score": 0.769,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232401.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1667,
+   1053,
+   333,
+   793
+  ],
+  "crop_window": [
+   1238,
+   854,
+   1190
+  ],
+  "det_score": 0.747,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232402.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1551,
+   1182,
+   518,
+   707
+  ],
+  "crop_window": [
+   1280,
+   1005,
+   1060
+  ],
+  "det_score": 0.813,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232403.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1847,
+   615,
+   491,
+   652
+  ],
+  "crop_window": [
+   1603,
+   451,
+   978
+  ],
+  "det_score": 0.857,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232404.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1393,
+   717,
+   615,
+   890
+  ],
+  "crop_window": [
+   1033,
+   495,
+   1334
+  ],
+  "det_score": 0.772,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232405.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1757,
+   860,
+   630,
+   863
+  ],
+  "crop_window": [
+   1424,
+   644,
+   1295
+  ],
+  "det_score": 0.782,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_232406.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1757,
+   1178,
+   350,
+   673
+  ],
+  "crop_window": [
+   1427,
+   1009,
+   1008
+  ],
+  "det_score": 0.781,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230838.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1786,
+   900,
+   344,
+   674
+  ],
+  "crop_window": [
+   1453,
+   731,
+   1010
+  ],
+  "det_score": 0.718,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230839.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1928,
+   997,
+   623,
+   757
+  ],
+  "crop_window": [
+   1671,
+   807,
+   1135
+  ],
+  "det_score": 0.785,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230840(0).jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1444,
+   1006,
+   353,
+   688
+  ],
+  "crop_window": [
+   1104,
+   833,
+   1032
+  ],
+  "det_score": 0.774,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230840.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1647,
+   1035,
+   497,
+   841
+  ],
+  "crop_window": [
+   1264,
+   824,
+   1262
+  ],
+  "det_score": 0.741,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230841.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1943,
+   999,
+   523,
+   705
+  ],
+  "crop_window": [
+   1676,
+   822,
+   1056
+  ],
+  "det_score": 0.771,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230842.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1734,
+   1125,
+   513,
+   1122
+  ],
+  "crop_window": [
+   1148,
+   844,
+   1683
+  ],
+  "det_score": 0.686,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230843.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1590,
+   879,
+   292,
+   546
+  ],
+  "crop_window": [
+   1325,
+   742,
+   819
+  ],
+  "det_score": 0.74,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230844.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1634,
+   808,
+   605,
+   681
+  ],
+  "crop_window": [
+   1425,
+   637,
+   1021
+  ],
+  "det_score": 0.781,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230845.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1394,
+   814,
+   509,
+   841
+  ],
+  "crop_window": [
+   1017,
+   603,
+   1262
+  ],
+  "det_score": 0.777,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230846.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1807,
+   963,
+   343,
+   655
+  ],
+  "crop_window": [
+   1486,
+   799,
+   982
+  ],
+  "det_score": 0.819,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230848.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1844,
+   949,
+   327,
+   454
+  ],
+  "crop_window": [
+   1666,
+   835,
+   680
+  ],
+  "det_score": 0.82,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230849.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1572,
+   1174,
+   384,
+   510
+  ],
+  "crop_window": [
+   1381,
+   1046,
+   765
+  ],
+  "det_score": 0.796,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230851.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1936,
+   1053,
+   454,
+   402
+  ],
+  "crop_window": [
+   1822,
+   913,
+   681
+  ],
+  "det_score": 0.857,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230853.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1761,
+   1039,
+   275,
+   413
+  ],
+  "crop_window": [
+   1589,
+   935,
+   619
+  ],
+  "det_score": 0.77,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230854.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   2037,
+   1100,
+   388,
+   791
+  ],
+  "crop_window": [
+   1637,
+   902,
+   1186
+  ],
+  "det_score": 0.722,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230724.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1604,
+   940,
+   464,
+   696
+  ],
+  "crop_window": [
+   1313,
+   765,
+   1043
+  ],
+  "det_score": 0.806,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230725.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1967,
+   763,
+   396,
+   665
+  ],
+  "crop_window": [
+   1666,
+   596,
+   997
+  ],
+  "det_score": 0.827,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230726.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1671,
+   903,
+   367,
+   819
+  ],
+  "crop_window": [
+   1240,
+   698,
+   1228
+  ],
+  "det_score": 0.765,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230727.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1734,
+   849,
+   297,
+   530
+  ],
+  "crop_window": [
+   1485,
+   716,
+   795
+  ],
+  "det_score": 0.743,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230728.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1388,
+   951,
+   487,
+   568
+  ],
+  "crop_window": [
+   1205,
+   809,
+   852
+  ],
+  "det_score": 0.796,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230729.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   2231,
+   789,
+   477,
+   664
+  ],
+  "crop_window": [
+   1971,
+   622,
+   996
+  ],
+  "det_score": 0.811,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230730.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1940,
+   848,
+   393,
+   818
+  ],
+  "crop_window": [
+   1523,
+   643,
+   1227
+  ],
+  "det_score": 0.765,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230731.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1452,
+   1007,
+   393,
+   651
+  ],
+  "crop_window": [
+   1160,
+   844,
+   976
+  ],
+  "det_score": 0.828,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230732.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1866,
+   927,
+   413,
+   700
+  ],
+  "crop_window": [
+   1546,
+   752,
+   1050
+  ],
+  "det_score": 0.788,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230733.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1869,
+   811,
+   415,
+   958
+  ],
+  "crop_window": [
+   1358,
+   571,
+   1436
+  ],
+  "det_score": 0.775,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230734.jpg",
+  "split": "train",
+  "class": "positive",
+  "battery_box": [
+   1569,
+   754,
+   438,
+   629
+  ],
+  "crop_window": [
+   1316,
+   596,
+   943
+  ],
+  "det_score": 0.808,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231138.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1821,
+   1127,
+   338,
+   642
+  ],
+  "crop_window": [
+   1508,
+   966,
+   962
+  ],
+  "det_score": 0.794,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231139.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1585,
+   1338,
+   571,
+   698
+  ],
+  "crop_window": [
+   1347,
+   1163,
+   1046
+  ],
+  "det_score": 0.815,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231140.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1740,
+   861,
+   621,
+   603
+  ],
+  "crop_window": [
+   1584,
+   696,
+   931
+  ],
+  "det_score": 0.797,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231142.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1579,
+   887,
+   645,
+   809
+  ],
+  "crop_window": [
+   1294,
+   684,
+   1213
+  ],
+  "det_score": 0.767,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231144.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1619,
+   858,
+   570,
+   860
+  ],
+  "crop_window": [
+   1259,
+   642,
+   1290
+  ],
+  "det_score": 0.728,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231145(0).jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1585,
+   876,
+   537,
+   638
+  ],
+  "crop_window": [
+   1374,
+   716,
+   957
+  ],
+  "det_score": 0.819,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231145.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1841,
+   774,
+   361,
+   708
+  ],
+  "crop_window": [
+   1490,
+   597,
+   1062
+  ],
+  "det_score": 0.784,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231146.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1818,
+   899,
+   512,
+   692
+  ],
+  "crop_window": [
+   1555,
+   726,
+   1037
+  ],
+  "det_score": 0.758,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231148.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   2049,
+   629,
+   440,
+   1001
+  ],
+  "crop_window": [
+   1519,
+   379,
+   1500
+  ],
+  "det_score": 0.644,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231149(0).jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1803,
+   862,
+   478,
+   567
+  ],
+  "crop_window": [
+   1616,
+   720,
+   849
+  ],
+  "det_score": 0.801,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231149.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1743,
+   870,
+   294,
+   549
+  ],
+  "crop_window": [
+   1477,
+   732,
+   822
+  ],
+  "det_score": 0.761,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231150.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1514,
+   798,
+   547,
+   669
+  ],
+  "crop_window": [
+   1285,
+   631,
+   1003
+  ],
+  "det_score": 0.805,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231152.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1787,
+   723,
+   434,
+   944
+  ],
+  "crop_window": [
+   1295,
+   486,
+   1416
+  ],
+  "det_score": 0.759,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231153.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1821,
+   780,
+   598,
+   649
+  ],
+  "crop_window": [
+   1632,
+   617,
+   974
+  ],
+  "det_score": 0.781,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231155.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1824,
+   1149,
+   284,
+   439
+  ],
+  "crop_window": [
+   1636,
+   1039,
+   659
+  ],
+  "det_score": 0.75,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231029.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1891,
+   1184,
+   276,
+   480
+  ],
+  "crop_window": [
+   1669,
+   1063,
+   719
+  ],
+  "det_score": 0.774,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231030.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1823,
+   1092,
+   294,
+   413
+  ],
+  "crop_window": [
+   1660,
+   989,
+   619
+  ],
+  "det_score": 0.447,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231032.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1816,
+   715,
+   566,
+   968
+  ],
+  "crop_window": [
+   1373,
+   472,
+   1452
+  ],
+  "det_score": 0.831,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231033.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1365,
+   515,
+   601,
+   803
+  ],
+  "crop_window": [
+   1063,
+   314,
+   1203
+  ],
+  "det_score": 0.816,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231034.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1844,
+   674,
+   667,
+   755
+  ],
+  "crop_window": [
+   1610,
+   484,
+   1133
+  ],
+  "det_score": 0.822,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231036.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1837,
+   830,
+   348,
+   604
+  ],
+  "crop_window": [
+   1558,
+   679,
+   905
+  ],
+  "det_score": 0.827,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231038.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1495,
+   695,
+   555,
+   628
+  ],
+  "crop_window": [
+   1301,
+   538,
+   942
+  ],
+  "det_score": 0.792,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231039.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1860,
+   753,
+   614,
+   843
+  ],
+  "crop_window": [
+   1535,
+   541,
+   1264
+  ],
+  "det_score": 0.78,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231040.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1563,
+   637,
+   523,
+   818
+  ],
+  "crop_window": [
+   1211,
+   432,
+   1227
+  ],
+  "det_score": 0.788,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231041.jpg",
+  "split": "val",
+  "class": "positive",
+  "battery_box": [
+   1872,
+   829,
+   383,
+   740
+  ],
+  "crop_window": [
+   1508,
+   643,
+   1110
+  ],
+  "det_score": 0.788,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230229.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1834,
+   1041,
+   236,
+   413
+  ],
+  "crop_window": [
+   1642,
+   937,
+   620
+  ],
+  "det_score": 0.749,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230230.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   2090,
+   1115,
+   303,
+   420
+  ],
+  "crop_window": [
+   1927,
+   1009,
+   629
+  ],
+  "det_score": 0.857,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230231(0).jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1782,
+   1124,
+   242,
+   477
+  ],
+  "crop_window": [
+   1545,
+   1005,
+   715
+  ],
+  "det_score": 0.802,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230231.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1735,
+   958,
+   233,
+   417
+  ],
+  "crop_window": [
+   1539,
+   853,
+   624
+  ],
+  "det_score": 0.755,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230232.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   2018,
+   1033,
+   260,
+   444
+  ],
+  "crop_window": [
+   1814,
+   922,
+   666
+  ],
+  "det_score": 0.842,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230233.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1773,
+   1090,
+   214,
+   379
+  ],
+  "crop_window": [
+   1595,
+   995,
+   568
+  ],
+  "det_score": 0.743,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230235.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1852,
+   1236,
+   215,
+   335
+  ],
+  "crop_window": [
+   1708,
+   1151,
+   502
+  ],
+  "det_score": 0.678,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230237.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1701,
+   1245,
+   341,
+   705
+  ],
+  "crop_window": [
+   1342,
+   1068,
+   1057
+  ],
+  "det_score": 0.801,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230238.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1438,
+   1016,
+   343,
+   589
+  ],
+  "crop_window": [
+   1167,
+   869,
+   883
+  ],
+  "det_score": 0.853,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230239.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1425,
+   1128,
+   397,
+   606
+  ],
+  "crop_window": [
+   1168,
+   976,
+   909
+  ],
+  "det_score": 0.8,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230240.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1967,
+   1204,
+   286,
+   601
+  ],
+  "crop_window": [
+   1658,
+   1053,
+   902
+  ],
+  "det_score": 0.767,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230241.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1733,
+   1129,
+   270,
+   514
+  ],
+  "crop_window": [
+   1482,
+   1000,
+   771
+  ],
+  "det_score": 0.798,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230242.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1964,
+   1244,
+   299,
+   538
+  ],
+  "crop_window": [
+   1709,
+   1109,
+   807
+  ],
+  "det_score": 0.824,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230243.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1946,
+   1215,
+   304,
+   558
+  ],
+  "crop_window": [
+   1678,
+   1075,
+   837
+  ],
+  "det_score": 0.814,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230244.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1623,
+   1174,
+   311,
+   488
+  ],
+  "crop_window": [
+   1412,
+   1052,
+   731
+  ],
+  "det_score": 0.809,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231023.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1825,
+   997,
+   343,
+   658
+  ],
+  "crop_window": [
+   1502,
+   832,
+   986
+  ],
+  "det_score": 0.732,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231024(0).jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1695,
+   762,
+   540,
+   658
+  ],
+  "crop_window": [
+   1471,
+   597,
+   986
+  ],
+  "det_score": 0.736,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231024.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1725,
+   1124,
+   560,
+   722
+  ],
+  "crop_window": [
+   1462,
+   943,
+   1083
+  ],
+  "det_score": 0.808,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231025.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1992,
+   948,
+   473,
+   739
+  ],
+  "crop_window": [
+   1674,
+   762,
+   1108
+  ],
+  "det_score": 0.769,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_231026.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1531,
+   835,
+   512,
+   712
+  ],
+  "crop_window": [
+   1252,
+   657,
+   1067
+  ],
+  "det_score": 0.767,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230714.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1930,
+   845,
+   306,
+   569
+  ],
+  "crop_window": [
+   1655,
+   702,
+   854
+  ],
+  "det_score": 0.683,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230716.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1360,
+   936,
+   526,
+   638
+  ],
+  "crop_window": [
+   1143,
+   776,
+   957
+  ],
+  "det_score": 0.792,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230717.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   2091,
+   647,
+   665,
+   630
+  ],
+  "crop_window": [
+   1924,
+   462,
+   997
+  ],
+  "det_score": 0.839,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/양극/20261125_230718.jpg",
+  "split": "test",
+  "class": "positive",
+  "battery_box": [
+   1922,
+   904,
+   334,
+   671
+  ],
+  "crop_window": [
+   1585,
+   736,
+   1006
+  ],
+  "det_score": 0.784,
+  "process": "far_crop"
+ },
+ {
+  "src": "양극/20261129_203027.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_203029.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201516.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201518.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_203000.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_203002.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_203022.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_203024.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200018.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200922.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200056.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201144.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_195800.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201133.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200324.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201323.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200206.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201057.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201541.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201335.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_195855.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201528.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200342.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201351.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200904.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201605.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_203005.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201308.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200421.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201640.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200936.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200200.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200551.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200134.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_202957.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200428.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200116.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200708.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201456.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201635.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201510.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200333.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201631.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200540.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200518.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201537.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201148.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201106.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201102.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200237.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201256.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201621.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200216.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_195946.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200805.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200940.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201122.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_203019.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200308.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200827.jpg",
+  "split": "train",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201412.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200405.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201116.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201644.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200822.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201627.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201612.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201522.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201341.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200943.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200534.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200648.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200227.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200142.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201624.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201531.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_195725.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_203008.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200005.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201506.jpg",
+  "split": "val",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200928.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201359.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201110.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200410.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200354.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200643.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200701.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200455.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200315.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_195909.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201304.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_195817.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201616.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201140.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200043.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200126.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200509.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200220.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_200841.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "양극/20261129_201405.jpg",
+  "split": "test",
+  "class": "positive",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/음극/20261125_230928.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1837,
+   1187,
+   285,
+   402
+  ],
+  "crop_window": [
+   1677,
+   1086,
+   603
+  ],
+  "det_score": 0.816,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230929.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   2027,
+   1175,
+   407,
+   438
+  ],
+  "crop_window": [
+   1901,
+   1065,
+   657
+  ],
+  "det_score": 0.845,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230930.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1638,
+   972,
+   369,
+   434
+  ],
+  "crop_window": [
+   1497,
+   863,
+   650
+  ],
+  "det_score": 0.874,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230931.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1944,
+   1217,
+   408,
+   830
+  ],
+  "crop_window": [
+   1525,
+   1009,
+   1244
+  ],
+  "det_score": 0.839,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230932.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1863,
+   836,
+   579,
+   688
+  ],
+  "crop_window": [
+   1636,
+   664,
+   1031
+  ],
+  "det_score": 0.902,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230933.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1666,
+   954,
+   412,
+   629
+  ],
+  "crop_window": [
+   1400,
+   796,
+   942
+  ],
+  "det_score": 0.881,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230935.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1842,
+   1328,
+   714,
+   743
+  ],
+  "crop_window": [
+   1641,
+   1142,
+   1114
+  ],
+  "det_score": 0.86,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230936.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1882,
+   887,
+   601,
+   700
+  ],
+  "crop_window": [
+   1657,
+   712,
+   1050
+  ],
+  "det_score": 0.895,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230938.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1527,
+   820,
+   730,
+   800
+  ],
+  "crop_window": [
+   1292,
+   619,
+   1200
+  ],
+  "det_score": 0.855,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230939.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1624,
+   691,
+   486,
+   1010
+  ],
+  "crop_window": [
+   1109,
+   438,
+   1515
+  ],
+  "det_score": 0.786,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230940.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1692,
+   1097,
+   437,
+   738
+  ],
+  "crop_window": [
+   1356,
+   912,
+   1107
+  ],
+  "det_score": 0.865,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230941.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1872,
+   997,
+   309,
+   515
+  ],
+  "crop_window": [
+   1640,
+   868,
+   772
+  ],
+  "det_score": 0.851,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230942.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1987,
+   796,
+   623,
+   628
+  ],
+  "crop_window": [
+   1827,
+   638,
+   941
+  ],
+  "det_score": 0.883,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230943.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1843,
+   751,
+   454,
+   696
+  ],
+  "crop_window": [
+   1548,
+   577,
+   1044
+  ],
+  "det_score": 0.865,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230944.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1874,
+   1066,
+   375,
+   804
+  ],
+  "crop_window": [
+   1458,
+   864,
+   1206
+  ],
+  "det_score": 0.833,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230743.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1981,
+   813,
+   289,
+   565
+  ],
+  "crop_window": [
+   1701,
+   671,
+   847
+  ],
+  "det_score": 0.513,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230744(0).jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1851,
+   736,
+   408,
+   613
+  ],
+  "crop_window": [
+   1595,
+   583,
+   919
+  ],
+  "det_score": 0.62,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230744.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1670,
+   780,
+   350,
+   572
+  ],
+  "crop_window": [
+   1415,
+   636,
+   857
+  ],
+  "det_score": 0.773,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230745.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1509,
+   695,
+   376,
+   729
+  ],
+  "crop_window": [
+   1150,
+   512,
+   1093
+  ],
+  "det_score": 0.73,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230746.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1948,
+   787,
+   441,
+   657
+  ],
+  "crop_window": [
+   1676,
+   622,
+   986
+  ],
+  "det_score": 0.567,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230747.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1850,
+   837,
+   255,
+   486
+  ],
+  "crop_window": [
+   1613,
+   715,
+   728
+  ],
+  "det_score": 0.63,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230748.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1602,
+   876,
+   345,
+   424
+  ],
+  "crop_window": [
+   1456,
+   769,
+   636
+  ],
+  "det_score": 0.685,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230749.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1712,
+   968,
+   444,
+   745
+  ],
+  "crop_window": [
+   1375,
+   781,
+   1117
+  ],
+  "det_score": 0.793,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230750.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1636,
+   664,
+   535,
+   679
+  ],
+  "crop_window": [
+   1393,
+   493,
+   1018
+  ],
+  "det_score": 0.775,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230751(0).jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1685,
+   878,
+   319,
+   713
+  ],
+  "crop_window": [
+   1310,
+   699,
+   1068
+  ],
+  "det_score": 0.664,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230751.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   2086,
+   899,
+   480,
+   728
+  ],
+  "crop_window": [
+   1779,
+   716,
+   1092
+  ],
+  "det_score": 0.751,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230752.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1671,
+   816,
+   287,
+   505
+  ],
+  "crop_window": [
+   1435,
+   689,
+   758
+  ],
+  "det_score": 0.537,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230753.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1849,
+   972,
+   363,
+   533
+  ],
+  "crop_window": [
+   1630,
+   838,
+   798
+  ],
+  "det_score": 0.704,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230754.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1782,
+   597,
+   388,
+   648
+  ],
+  "crop_window": [
+   1489,
+   435,
+   971
+  ],
+  "det_score": 0.663,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230755.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1689,
+   906,
+   391,
+   835
+  ],
+  "crop_window": [
+   1258,
+   697,
+   1252
+  ],
+  "det_score": 0.615,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232127.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1778,
+   1109,
+   309,
+   550
+  ],
+  "crop_window": [
+   1519,
+   971,
+   825
+  ],
+  "det_score": 0.781,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232128.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1735,
+   1170,
+   337,
+   511
+  ],
+  "crop_window": [
+   1520,
+   1041,
+   765
+  ],
+  "det_score": 0.741,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232129.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   2009,
+   818,
+   687,
+   614
+  ],
+  "crop_window": [
+   1837,
+   610,
+   1029
+  ],
+  "det_score": 0.875,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232130.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1931,
+   705,
+   300,
+   698
+  ],
+  "crop_window": [
+   1557,
+   530,
+   1046
+  ],
+  "det_score": 0.762,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232131.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1856,
+   539,
+   487,
+   710
+  ],
+  "crop_window": [
+   1567,
+   361,
+   1064
+  ],
+  "det_score": 0.606,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232132.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1603,
+   757,
+   557,
+   795
+  ],
+  "crop_window": [
+   1284,
+   558,
+   1192
+  ],
+  "det_score": 0.727,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232133.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1518,
+   712,
+   334,
+   865
+  ],
+  "crop_window": [
+   1035,
+   495,
+   1298
+  ],
+  "det_score": 0.795,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232134.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1746,
+   823,
+   359,
+   657
+  ],
+  "crop_window": [
+   1432,
+   658,
+   984
+  ],
+  "det_score": 0.768,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232135.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1855,
+   1017,
+   356,
+   489
+  ],
+  "crop_window": [
+   1666,
+   894,
+   733
+  ],
+  "det_score": 0.666,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232136.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1579,
+   897,
+   465,
+   595
+  ],
+  "crop_window": [
+   1364,
+   748,
+   893
+  ],
+  "det_score": 0.766,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232137.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1700,
+   943,
+   374,
+   731
+  ],
+  "crop_window": [
+   1338,
+   759,
+   1096
+  ],
+  "det_score": 0.714,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232138.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1548,
+   762,
+   641,
+   722
+  ],
+  "crop_window": [
+   1327,
+   581,
+   1083
+  ],
+  "det_score": 0.749,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232139.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1672,
+   1106,
+   312,
+   609
+  ],
+  "crop_window": [
+   1370,
+   954,
+   913
+  ],
+  "det_score": 0.752,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232140.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1582,
+   608,
+   482,
+   722
+  ],
+  "crop_window": [
+   1282,
+   428,
+   1082
+  ],
+  "det_score": 0.697,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232141.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1614,
+   856,
+   644,
+   760
+  ],
+  "crop_window": [
+   1366,
+   665,
+   1139
+  ],
+  "det_score": 0.792,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231200.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1920,
+   1066,
+   348,
+   658
+  ],
+  "crop_window": [
+   1599,
+   901,
+   987
+  ],
+  "det_score": 0.84,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231201(0).jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1451,
+   738,
+   435,
+   738
+  ],
+  "crop_window": [
+   1114,
+   553,
+   1107
+  ],
+  "det_score": 0.86,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231201.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1745,
+   1160,
+   458,
+   639
+  ],
+  "crop_window": [
+   1494,
+   999,
+   958
+  ],
+  "det_score": 0.834,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231202.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1542,
+   753,
+   526,
+   793
+  ],
+  "crop_window": [
+   1209,
+   554,
+   1190
+  ],
+  "det_score": 0.846,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231203.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1877,
+   860,
+   410,
+   816
+  ],
+  "crop_window": [
+   1469,
+   656,
+   1224
+  ],
+  "det_score": 0.831,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231204.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1833,
+   656,
+   413,
+   1017
+  ],
+  "crop_window": [
+   1276,
+   401,
+   1526
+  ],
+  "det_score": 0.815,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231206.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1789,
+   1152,
+   298,
+   459
+  ],
+  "crop_window": [
+   1593,
+   1037,
+   689
+  ],
+  "det_score": 0.818,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231208.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1834,
+   1192,
+   296,
+   413
+  ],
+  "crop_window": [
+   1672,
+   1088,
+   619
+  ],
+  "det_score": 0.741,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231209.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1454,
+   639,
+   571,
+   658
+  ],
+  "crop_window": [
+   1245,
+   474,
+   987
+  ],
+  "det_score": 0.815,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231210.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1619,
+   712,
+   603,
+   851
+  ],
+  "crop_window": [
+   1281,
+   499,
+   1276
+  ],
+  "det_score": 0.873,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231211(0).jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1764,
+   700,
+   329,
+   652
+  ],
+  "crop_window": [
+   1439,
+   536,
+   977
+  ],
+  "det_score": 0.784,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231211.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1745,
+   785,
+   390,
+   882
+  ],
+  "crop_window": [
+   1278,
+   564,
+   1323
+  ],
+  "det_score": 0.813,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231212.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1758,
+   1019,
+   585,
+   697
+  ],
+  "crop_window": [
+   1527,
+   844,
+   1045
+  ],
+  "det_score": 0.879,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231213.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1977,
+   838,
+   424,
+   704
+  ],
+  "crop_window": [
+   1660,
+   662,
+   1056
+  ],
+  "det_score": 0.852,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231214.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1601,
+   897,
+   508,
+   979
+  ],
+  "crop_window": [
+   1120,
+   652,
+   1468
+  ],
+  "det_score": 0.793,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231048.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1774,
+   1025,
+   326,
+   455
+  ],
+  "crop_window": [
+   1595,
+   911,
+   681
+  ],
+  "det_score": 0.821,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231049.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1785,
+   891,
+   494,
+   470
+  ],
+  "crop_window": [
+   1661,
+   755,
+   740
+  ],
+  "det_score": 0.852,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231051.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1673,
+   624,
+   458,
+   588
+  ],
+  "crop_window": [
+   1460,
+   476,
+   882
+  ],
+  "det_score": 0.822,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231052.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1715,
+   432,
+   635,
+   939
+  ],
+  "crop_window": [
+   1329,
+   197,
+   1407
+  ],
+  "det_score": 0.824,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231053.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1518,
+   598,
+   512,
+   875
+  ],
+  "crop_window": [
+   1117,
+   379,
+   1311
+  ],
+  "det_score": 0.837,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231054.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1761,
+   964,
+   515,
+   647
+  ],
+  "crop_window": [
+   1532,
+   802,
+   970
+  ],
+  "det_score": 0.878,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231056.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1757,
+   790,
+   380,
+   771
+  ],
+  "crop_window": [
+   1368,
+   596,
+   1157
+  ],
+  "det_score": 0.827,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231057.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1814,
+   414,
+   530,
+   1091
+  ],
+  "crop_window": [
+   1260,
+   141,
+   1635
+  ],
+  "det_score": 0.804,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231059.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1488,
+   643,
+   656,
+   910
+  ],
+  "crop_window": [
+   1132,
+   415,
+   1365
+  ],
+  "det_score": 0.823,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231100.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1476,
+   522,
+   788,
+   869
+  ],
+  "crop_window": [
+   1217,
+   304,
+   1303
+  ],
+  "det_score": 0.855,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231101.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1770,
+   703,
+   341,
+   592
+  ],
+  "crop_window": [
+   1495,
+   554,
+   888
+  ],
+  "det_score": 0.824,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231102.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1567,
+   669,
+   519,
+   670
+  ],
+  "crop_window": [
+   1323,
+   501,
+   1005
+  ],
+  "det_score": 0.816,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231104.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1644,
+   1307,
+   709,
+   811
+  ],
+  "crop_window": [
+   1390,
+   1104,
+   1216
+  ],
+  "det_score": 0.841,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231105.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1568,
+   840,
+   675,
+   746
+  ],
+  "crop_window": [
+   1346,
+   652,
+   1119
+  ],
+  "det_score": 0.857,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_231107.jpg",
+  "split": "train",
+  "class": "negative",
+  "battery_box": [
+   1275,
+   870,
+   928,
+   876
+  ],
+  "crop_window": [
+   1042,
+   612,
+   1392
+  ],
+  "det_score": 0.852,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230509(0).jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   2030,
+   1064,
+   369,
+   495
+  ],
+  "crop_window": [
+   1842,
+   940,
+   742
+  ],
+  "det_score": 0.823,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230509.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1822,
+   1007,
+   253,
+   446
+  ],
+  "crop_window": [
+   1614,
+   895,
+   668
+  ],
+  "det_score": 0.829,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230510.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1219,
+   913,
+   390,
+   592
+  ],
+  "crop_window": [
+   970,
+   765,
+   887
+  ],
+  "det_score": 0.857,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230511.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1697,
+   1078,
+   241,
+   612
+  ],
+  "crop_window": [
+   1358,
+   925,
+   917
+  ],
+  "det_score": 0.769,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230512.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1913,
+   1013,
+   385,
+   498
+  ],
+  "crop_window": [
+   1731,
+   888,
+   746
+  ],
+  "det_score": 0.737,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230513.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1748,
+   947,
+   233,
+   371
+  ],
+  "crop_window": [
+   1586,
+   854,
+   556
+  ],
+  "det_score": 0.827,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230514.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1485,
+   1001,
+   294,
+   329
+  ],
+  "crop_window": [
+   1385,
+   918,
+   492
+  ],
+  "det_score": 0.798,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230516.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1977,
+   1091,
+   672,
+   708
+  ],
+  "crop_window": [
+   1782,
+   914,
+   1061
+  ],
+  "det_score": 0.847,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230517.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1750,
+   1069,
+   364,
+   655
+  ],
+  "crop_window": [
+   1440,
+   905,
+   982
+  ],
+  "det_score": 0.846,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230518.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1417,
+   1159,
+   438,
+   803
+  ],
+  "crop_window": [
+   1033,
+   958,
+   1205
+  ],
+  "det_score": 0.818,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230519.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1943,
+   1029,
+   467,
+   710
+  ],
+  "crop_window": [
+   1644,
+   851,
+   1064
+  ],
+  "det_score": 0.77,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230520.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1815,
+   952,
+   296,
+   651
+  ],
+  "crop_window": [
+   1475,
+   789,
+   976
+  ],
+  "det_score": 0.774,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230521.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1711,
+   722,
+   435,
+   590
+  ],
+  "crop_window": [
+   1485,
+   574,
+   885
+  ],
+  "det_score": 0.857,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230522.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1826,
+   1035,
+   283,
+   728
+  ],
+  "crop_window": [
+   1422,
+   853,
+   1091
+  ],
+  "det_score": 0.839,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_230523.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1845,
+   969,
+   323,
+   527
+  ],
+  "crop_window": [
+   1610,
+   837,
+   789
+  ],
+  "det_score": 0.794,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232412.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1805,
+   1028,
+   273,
+   449
+  ],
+  "crop_window": [
+   1604,
+   915,
+   673
+  ],
+  "det_score": 0.804,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232413.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1607,
+   1064,
+   436,
+   550
+  ],
+  "crop_window": [
+   1412,
+   926,
+   824
+  ],
+  "det_score": 0.84,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232414.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1816,
+   833,
+   445,
+   584
+  ],
+  "crop_window": [
+   1599,
+   686,
+   876
+  ],
+  "det_score": 0.828,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232415.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1378,
+   897,
+   641,
+   761
+  ],
+  "crop_window": [
+   1127,
+   706,
+   1141
+  ],
+  "det_score": 0.828,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232417.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1670,
+   855,
+   600,
+   710
+  ],
+  "crop_window": [
+   1436,
+   677,
+   1065
+  ],
+  "det_score": 0.832,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232418.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1706,
+   770,
+   490,
+   814
+  ],
+  "crop_window": [
+   1340,
+   566,
+   1221
+  ],
+  "det_score": 0.784,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232419.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1782,
+   739,
+   466,
+   908
+  ],
+  "crop_window": [
+   1333,
+   511,
+   1362
+  ],
+  "det_score": 0.83,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232420.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1852,
+   1134,
+   403,
+   682
+  ],
+  "crop_window": [
+   1541,
+   963,
+   1023
+  ],
+  "det_score": 0.808,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232421.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1854,
+   826,
+   449,
+   650
+  ],
+  "crop_window": [
+   1590,
+   663,
+   975
+  ],
+  "det_score": 0.851,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232422.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1910,
+   741,
+   634,
+   856
+  ],
+  "crop_window": [
+   1585,
+   527,
+   1283
+  ],
+  "det_score": 0.86,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232423(0).jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1638,
+   884,
+   554,
+   771
+  ],
+  "crop_window": [
+   1336,
+   691,
+   1156
+  ],
+  "det_score": 0.761,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232423.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1824,
+   834,
+   467,
+   747
+  ],
+  "crop_window": [
+   1496,
+   647,
+   1120
+  ],
+  "det_score": 0.805,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232424.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1645,
+   746,
+   551,
+   868
+  ],
+  "crop_window": [
+   1268,
+   528,
+   1302
+  ],
+  "det_score": 0.844,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232425.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1807,
+   1043,
+   347,
+   702
+  ],
+  "crop_window": [
+   1454,
+   867,
+   1052
+  ],
+  "det_score": 0.769,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232427.jpg",
+  "split": "val",
+  "class": "negative",
+  "battery_box": [
+   1580,
+   778,
+   556,
+   796
+  ],
+  "crop_window": [
+   1260,
+   578,
+   1194
+  ],
+  "det_score": 0.757,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232231.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1919,
+   826,
+   270,
+   598
+  ],
+  "crop_window": [
+   1605,
+   676,
+   897
+  ],
+  "det_score": 0.83,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232232.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1518,
+   912,
+   530,
+   738
+  ],
+  "crop_window": [
+   1229,
+   727,
+   1107
+  ],
+  "det_score": 0.879,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232233.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   2032,
+   594,
+   494,
+   642
+  ],
+  "crop_window": [
+   1797,
+   433,
+   963
+  ],
+  "det_score": 0.843,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232234.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1866,
+   660,
+   433,
+   861
+  ],
+  "crop_window": [
+   1436,
+   444,
+   1291
+  ],
+  "det_score": 0.826,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232235.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1824,
+   665,
+   478,
+   720
+  ],
+  "crop_window": [
+   1523,
+   484,
+   1079
+  ],
+  "det_score": 0.865,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232236.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1979,
+   711,
+   587,
+   629
+  ],
+  "crop_window": [
+   1800,
+   554,
+   944
+  ],
+  "det_score": 0.873,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232237.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1557,
+   627,
+   502,
+   815
+  ],
+  "crop_window": [
+   1196,
+   423,
+   1222
+  ],
+  "det_score": 0.882,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232238.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1566,
+   771,
+   769,
+   789
+  ],
+  "crop_window": [
+   1359,
+   573,
+   1183
+  ],
+  "det_score": 0.873,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232239.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1974,
+   593,
+   345,
+   850
+  ],
+  "crop_window": [
+   1508,
+   380,
+   1275
+  ],
+  "det_score": 0.831,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232240.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1774,
+   879,
+   421,
+   622
+  ],
+  "crop_window": [
+   1517,
+   723,
+   933
+  ],
+  "det_score": 0.847,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232241.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1887,
+   973,
+   505,
+   706
+  ],
+  "crop_window": [
+   1609,
+   796,
+   1059
+  ],
+  "det_score": 0.843,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232242.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1717,
+   289,
+   623,
+   793
+  ],
+  "crop_window": [
+   1433,
+   90,
+   1189
+  ],
+  "det_score": 0.848,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232243.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1491,
+   706,
+   697,
+   918
+  ],
+  "crop_window": [
+   1151,
+   476,
+   1377
+  ],
+  "det_score": 0.844,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232245.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1636,
+   669,
+   620,
+   714
+  ],
+  "crop_window": [
+   1410,
+   490,
+   1071
+  ],
+  "det_score": 0.879,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/음극/20261125_232246.jpg",
+  "split": "test",
+  "class": "negative",
+  "battery_box": [
+   1990,
+   1137,
+   309,
+   731
+  ],
+  "crop_window": [
+   1595,
+   954,
+   1097
+  ],
+  "det_score": 0.832,
+  "process": "far_crop"
+ },
+ {
+  "src": "음극/20261129_202206.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202208.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202746.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202748.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202808.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202810.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202321.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202323.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202008.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202349.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201900.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202441.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202710.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202105.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202116.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202109.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202005.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202911.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201946.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202041.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202214.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202438.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202907.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202720.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202144.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202140.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202702.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202047.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202058.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202551.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202754.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202833.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202202.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201955.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202515.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202217.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202729.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202814.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202318.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202726.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201904.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202503.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202618.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202016.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202714.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201857.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202631.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202339.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202101.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202707.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202332.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202150.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202445.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202435.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202842.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202903.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202751.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202459.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202153.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202147.jpg",
+  "split": "train",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202554.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202804.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202012.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202849.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202615.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202353.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202051.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202839.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202512.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202342.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201835.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202327.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202659.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202655.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201936.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202624.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201950.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202757.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202836.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201824.jpg",
+  "split": "val",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202044.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202451.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202800.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202914.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202605.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202001.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202717.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202635.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202610.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202858.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202601.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201831.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201913.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201816.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201940.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201909.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_201756.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202508.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202346.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ },
+ {
+  "src": "음극/20261129_202055.jpg",
+  "split": "test",
+  "class": "negative",
+  "process": "close_resize"
+ }
+]

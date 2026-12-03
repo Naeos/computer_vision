@@ -1,0 +1,12 @@
+# 학습 환경 (Google Colab, T4 GPU)
+# Colab에는 torch/torchvision/numpy/pandas/matplotlib/scikit-learn/pillow/tqdm이 기본 설치되어 있고 torchinfo만 추가 설치함.
+# 실제 학습에 사용한 버전으로 고정된 목록은 05_compare_models.ipynb 실행 후 final/requirements_train.txt 에 자동 생성됨.
+torch
+torchvision
+torchinfo
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+tqdm
