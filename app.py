@@ -70,7 +70,8 @@ def build_app(cfg: dict[str, Any], predictor: Predictor, lm: LoadedModel, load_f
     """탭 3개(이미지 / 영상 / 웹캠)짜리 Gradio 앱을 만든다."""
     disp = cfg["display"]
     thr = predictor.threshold
-    crop_ratio = float(cfg.get("crop", {}).get("center_ratio", 0.6))
+    crop_cfg = cfg.get("crop", {})
+    crop_ratio = float(crop_cfg.get("center_ratio", 0.6))
     wcfg = cfg.get("webcam", {})
     window = max(1, int(wcfg.get("smoothing_window", 5)))
     font_path = find_korean_font(disp.get("font_path"))
@@ -144,7 +145,8 @@ def build_app(cfg: dict[str, Any], predictor: Predictor, lm: LoadedModel, load_f
                     with gr.Column():
                         img_in = gr.Image(type="filepath", sources=["upload", "webcam", "clipboard"],
                                           label="건전지 단면 이미지", height=360, elem_id="image-input")
-                        img_crop = gr.Checkbox(label=f"가운데 영역만 판별 (짧은 변의 {crop_ratio:.0%})", value=False)
+                        img_crop = gr.Checkbox(label=f"가운데 영역만 판별 (짧은 변의 {crop_ratio:.0%})",
+                                               value=bool(crop_cfg.get("image_default", False)))
                         img_btn = gr.Button("판별하기", variant="primary")
                     with gr.Column():
                         img_card = gr.HTML(placeholder_card_html())
@@ -162,12 +164,14 @@ def build_app(cfg: dict[str, Any], predictor: Predictor, lm: LoadedModel, load_f
             with gr.Tab("🎬 영상 판별"):
                 gr.Markdown(
                     f"휴대폰으로 찍은 영상(mp4 / mov)을 올리면 초당 {cfg['video']['sample_fps']}장씩 판별해 "
-                    f"라벨을 입힌 결과 영상을 만듭니다. 최대 {cfg['video'].get('max_seconds', 30)}초까지 처리합니다."
+                    f"라벨을 입힌 결과 영상을 만듭니다. 최대 {cfg['video'].get('max_seconds', 30)}초까지 처리합니다.  \n"
+                    "촬영 요령: 건전지 단면을 **화면 가운데에 크게** 담아 주세요. 기본으로 가운데 영역만 잘라서 판별합니다."
                 )
                 with gr.Row():
                     with gr.Column():
                         vid_in = gr.Video(label="입력 영상", sources=["upload", "webcam"], height=360, elem_id="video-input")
-                        vid_crop = gr.Checkbox(label=f"가운데 영역만 판별 (짧은 변의 {crop_ratio:.0%})", value=False)
+                        vid_crop = gr.Checkbox(label=f"가운데 영역만 판별 (짧은 변의 {crop_ratio:.0%}, 노란 박스)",
+                                               value=bool(crop_cfg.get("video_default", True)))
                         vid_btn = gr.Button("영상 판별하기", variant="primary")
                     with gr.Column():
                         vid_out = gr.Video(label="결과 영상", height=360, autoplay=True, interactive=False)
