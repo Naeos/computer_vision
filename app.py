@@ -57,6 +57,33 @@ def prepare_model(cfg: dict[str, Any]) -> tuple[LoadedModel, bool]:
         return lm, True
 
 
+IMAGE_OPEN_ERROR = "이미지 파일을 열 수 없습니다. jpg / png 같은 사진 파일인지 확인해 주세요."
+VIDEO_OPEN_ERROR = "영상 파일을 열 수 없습니다. mp4 / mov 형식인지 확인해 주세요."
+
+
+def korean_preprocess_errors(component: gr.components.Component, message: str) -> gr.components.Component:
+    """입력 컴포넌트의 전처리 실패를 한국어 안내로 바꾼다.
+
+    gr.Image는 핸들러(on_image)가 호출되기 전에 Gradio가 직접 PIL로 파일을 연다.
+    그래서 txt·깨진 jpg·영상 파일을 올리면 우리 try/except에 닿기 전에
+    영어 오류("Could not preprocess input component ...")가 뜬다.
+    Gradio는 전처리 중 gr.Error는 그대로 화면에 보여 주므로, 여기서 gr.Error로 바꿔 던진다.
+    """
+    original = component.preprocess
+
+    def preprocess(payload: Any) -> Any:
+        try:
+            return original(payload)
+        except gr.Error:
+            raise
+        except Exception as e:
+            log.warning("입력 전처리 실패 (%s): %s", type(component).__name__, e)
+            raise gr.Error(message) from e
+
+    component.preprocess = preprocess  # type: ignore[method-assign]
+    return component
+
+
 def list_samples(exts: set[str]) -> list[str]:
     """samples/ 폴더에서 해당 확장자 파일 목록 (gr.Examples용)."""
     if not SAMPLES_DIR.exists():
@@ -90,7 +117,7 @@ def build_app(cfg: dict[str, Any], predictor: Predictor, lm: LoadedModel, load_f
         try:
             img = load_image(path)
         except (UnidentifiedImageError, OSError) as e:
-            raise gr.Error("이미지 파일을 열 수 없습니다. jpg / png 파일인지 확인해 주세요.") from e
+            raise gr.Error(IMAGE_OPEN_ERROR) from e
         if use_crop:
             img = crop_center(img, crop_ratio)
         pred = _safe_predict(predictor, img)
@@ -143,8 +170,10 @@ def build_app(cfg: dict[str, Any], predictor: Predictor, lm: LoadedModel, load_f
             with gr.Tab("📷 이미지 판별"):
                 with gr.Row():
                     with gr.Column():
-                        img_in = gr.Image(type="filepath", sources=["upload", "webcam", "clipboard"],
-                                          label="건전지 단면 이미지", height=360, elem_id="image-input")
+                        img_in = korean_preprocess_errors(
+                            gr.Image(type="filepath", sources=["upload", "webcam", "clipboard"],
+                                     label="건전지 단면 이미지", height=360, elem_id="image-input"),
+                            IMAGE_OPEN_ERROR)
                         img_crop = gr.Checkbox(label=f"가운데 영역만 판별 (짧은 변의 {crop_ratio:.0%})",
                                                value=bool(crop_cfg.get("image_default", False)))
                         img_btn = gr.Button("판별하기", variant="primary")
@@ -169,7 +198,9 @@ def build_app(cfg: dict[str, Any], predictor: Predictor, lm: LoadedModel, load_f
                 )
                 with gr.Row():
                     with gr.Column():
-                        vid_in = gr.Video(label="입력 영상", sources=["upload", "webcam"], height=360, elem_id="video-input")
+                        vid_in = korean_preprocess_errors(
+                            gr.Video(label="입력 영상", sources=["upload", "webcam"], height=360, elem_id="video-input"),
+                            VIDEO_OPEN_ERROR)
                         vid_crop = gr.Checkbox(label=f"가운데 영역만 판별 (짧은 변의 {crop_ratio:.0%}, 노란 박스)",
                                                value=bool(crop_cfg.get("video_default", True)))
                         vid_btn = gr.Button("영상 판별하기", variant="primary")
