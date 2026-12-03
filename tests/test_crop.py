@@ -132,3 +132,44 @@ def test_webcam_feeds_only_guide_box(cfg: dict, spy, size: tuple[int, int]):
     process_webcam_frame(boxed_frame(w, h, ratio), None, predictor, cfg, None)
     assert len(seen) == 1
     assert_only_box(seen[0], w, h, ratio, tol=1)  # 무손실이라 정확히 같아야 한다
+
+
+# ------------------------------------------------------------------ 디버그 크롭 저장
+
+def test_debug_crops_saved_every_second(tmp_path: Path, cfg: dict, spy):
+    """debug_crop_every_s마다 모델 입력(crop.png)과 박스를 그린 전체 프레임(frame.jpg)이 저장된다."""
+    import imageio_ffmpeg
+
+    predictor, seen = spy
+    w, h, ratio = 320, 240, float(cfg["crop"]["center_ratio"])
+    cfg["video"]["debug_crops_dir"] = "debug_crops"
+    cfg["video"]["debug_crop_every_s"] = 1.0
+    path = tmp_path / "dbg.mp4"
+    gen = imageio_ffmpeg.write_frames(str(path), (w, h), fps=10, codec="libx264", macro_block_size=2)
+    gen.send(None)
+    for _ in range(25):  # 2.5초 → 0, 1, 2초에 저장
+        gen.send(boxed_frame(w, h, ratio))
+    gen.close()
+
+    r = process_video(path, predictor, cfg, center_crop=True)
+    folder = Path(cfg["video"]["output_dir"]) / "debug_crops" / r.output_path.stem
+    crops = sorted(folder.glob("*_crop.png"))
+    assert [c.name[:7] for c in crops] == ["t000.0s", "t001.0s", "t002.0s"]
+    assert len(list(folder.glob("*_frame.jpg"))) == 3
+    # 저장된 크롭 = 모델에 들어간 이미지 그대로
+    assert np.array_equal(np.asarray(Image.open(crops[0])), np.asarray(seen[0]))
+
+
+def test_debug_crops_off_when_zero(tmp_path: Path, cfg: dict, spy):
+    predictor, _ = spy
+    cfg["video"]["debug_crop_every_s"] = 0
+    import imageio_ffmpeg
+
+    path = tmp_path / "off.mp4"
+    gen = imageio_ffmpeg.write_frames(str(path), (64, 48), fps=10, codec="libx264", macro_block_size=2)
+    gen.send(None)
+    for _ in range(5):
+        gen.send(boxed_frame(64, 48, 0.6))
+    gen.close()
+    process_video(path, predictor, cfg, center_crop=True)
+    assert not (Path(cfg["video"]["output_dir"]) / "debug_crops").exists()
